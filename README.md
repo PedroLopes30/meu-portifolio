@@ -27,3 +27,7 @@ npm run preview
 - HawkIF — projeto integrador em desenvolvimento.
 - Password Generator — [repositório](https://github.com/PedroLopes30/password-generator).
 - Sistema Escolar — [repositório](https://github.com/PedroLopes30/Sistema-Escolar-PI).
+
+## Como acessar
+
+- Link - [portifólio](https://meu-portifolio-virid-three.vercel.app/)
