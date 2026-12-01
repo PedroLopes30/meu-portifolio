@@ -31,3 +31,6 @@ npm run preview
 ## Como acessar
 
 - Link - [portifólio](https://meu-portifolio-virid-three.vercel.app/)
+
+<img width="921" height="638" alt="image" src="https://github.com/user-attachments/assets/97a53230-bf08-462e-ac76-6aa9be4aade7" />
+
